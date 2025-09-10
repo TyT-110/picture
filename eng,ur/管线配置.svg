@@ -1,0 +1,249 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="656.812202433566" height="608.5229299540013" viewBox="181.66717663217594 230.6562456894526 656.812202433566 608.5229299540013">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5"
+            orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#000" />
+    </marker>
+  </defs>
+
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="614.3078592923243" y2="325.68361099522184"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="572.3912314230588" y="422.0624388849118"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="409.4746041206352" y2="659.1321911681165"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="469.9746038372142" y="588.7867289713591"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="692.9303732402119" y2="366.989594933554"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="611.7024883970025" y="442.7154308540779"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="516.474600785065" y2="307.3229123561193"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="523.4746021694291" y="412.8820895653605"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="723.2903530784276" y2="428.15625939245814"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="626.8824783161105" y="473.29876308352993"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="425.269712353387" y2="737.9533621163617"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="477.8721579535901" y="628.1973144454818"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="667.5345340487949" y2="709.4028458854438"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="599.004568801294" y="613.9220563300228"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="731.6943467071762" y2="664.7192913177403"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="631.0844751304847" y="591.580279046171"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="281.66717663217594" y2="497.3367056303125"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="406.0708900929846" y="507.8889862024571"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="305.4364131196789" y2="412.0169309148769"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="417.9555083367361" y="465.2290988447394"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="731.0277395567891" y2="599.0250817082047"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="630.7511715552912" y="558.7331742414033"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="427.1503746893835" y2="318.4728053111548"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="478.8124891215884" y="418.45703604287826"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="748.4793790657419" y2="491.15627400117603"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="639.4769913097675" y="504.7987703878889"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="628.1412416017495" y2="762.5125089767871"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="579.3079225777714" y="640.4768878756945"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="323.4104889954934" y2="653.4139568454762"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="426.9425462746433" y="585.927611810039"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="383.10307632446086" y2="378.01693340165747"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="456.78883993912706" y="448.2291000881296"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="528.6413086747674" y2="745.9533668259438"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="529.5579561142804" y="632.1973168002728"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="530.4746035537933" y1="528.4412667746018" x2="320.474607339352" y2="579.4412385204247"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="425.47460544657264" y="548.9412526475132"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <rect x="480.4746035537932" y="501.77460010793516" width="100" height="53.33333333333333"
+        fill="white" stroke="#000" stroke-width="2" />
+  <text x="530.4746035537933" y="528.4412667746018"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">管线配置表</text>
+    
+  <ellipse cx="614.3078592923243" cy="325.68361099522184" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="614.3078592923243" y="325.68361099522184"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">主键ID</text>
+    
+  <ellipse cx="409.4746041206352" cy="659.1321911681165" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="409.4746041206352" y="659.1321911681165"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">项目ID</text>
+    
+  <ellipse cx="692.9303732402119" cy="366.989594933554" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="692.9303732402119" y="366.989594933554"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">管线名称</text>
+    
+  <ellipse cx="516.474600785065" cy="307.3229123561193" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="516.474600785065" y="307.3229123561193"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">管线编号</text>
+    
+  <ellipse cx="723.2903530784276" cy="428.15625939245814" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="723.2903530784276" y="428.15625939245814"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">长度</text>
+    
+  <ellipse cx="425.269712353387" cy="737.9533621163617" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="425.269712353387" y="737.9533621163617"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">外径(mm)</text>
+    
+  <ellipse cx="667.5345340487949" cy="709.4028458854438" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="667.5345340487949" y="709.4028458854438"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">壁厚(mm)</text>
+    
+  <ellipse cx="731.6943467071762" cy="664.7192913177403" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="731.6943467071762" y="664.7192913177403"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">内径(mm)</text>
+    
+  <ellipse cx="281.66717663217594" cy="497.3367056303125" rx="50" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="281.66717663217594" y="497.3367056303125"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">当量粗糙度</text>
+    
+  <ellipse cx="305.4364131196789" cy="412.0169309148769" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="305.4364131196789" y="412.0169309148769"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">起点高程</text>
+    
+  <ellipse cx="731.0277395567891" cy="599.0250817082047" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="731.0277395567891" y="599.0250817082047"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">终点高程</text>
+    
+  <ellipse cx="427.1503746893835" cy="318.4728053111548" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="427.1503746893835" y="318.4728053111548"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">高程差</text>
+    
+  <ellipse cx="748.4793790657419" cy="491.15627400117603" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="748.4793790657419" y="491.15627400117603"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">设计输量</text>
+    
+  <ellipse cx="628.1412416017495" cy="762.5125089767871" rx="50" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="628.1412416017495" y="762.5125089767871"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">最大操作压</text>
+    
+  <ellipse cx="323.4104889954934" cy="653.4139568454762" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="323.4104889954934" y="653.4139568454762"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">设计压力</text>
+    
+  <ellipse cx="383.10307632446086" cy="378.01693340165747" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="383.10307632446086" y="378.01693340165747"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">钢级</text>
+    
+  <ellipse cx="528.6413086747674" cy="745.9533668259438" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="528.6413086747674" y="745.9533668259438"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">创建时间</text>
+    
+  <ellipse cx="320.474607339352" cy="579.4412385204247" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="320.474607339352" y="579.4412385204247"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">更新时间</text>
+    </svg>

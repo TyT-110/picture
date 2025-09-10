@@ -1,0 +1,392 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1112.052972167452" height="889.7575141692474" viewBox="-32.32342220868029 69.23702604956252 1112.052972167452 889.7575141692474">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5"
+            orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#000" />
+    </marker>
+  </defs>
+
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="884.8293422078776" y2="450.8596917278736"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="785.6425308144662" y="461.66360893309695"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="820.9294476356671" y2="707.0969300037505"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="753.692583528361" y="589.7822280710354"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="289.6099055189289" y2="195.01894037268187"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="488.03281246999177" y="333.7432332555011"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="357.09882817443224" y2="780.3500309072944"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="521.7772737977434" y="626.4087785228073"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="600.6499242914601" y2="175.1078297015726"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="643.5528218562574" y="323.7876779199464"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="384.12098543960917" y2="145.9036927162292"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="535.288352430332" y="309.18560942727476"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="903.3517325318574" y2="571.7230493953759"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="794.903725976456" y="522.0952877668481"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="165.87656579677605" y2="680.4969189077663"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="426.1661426089154" y="576.4822225230432"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="934.0293176938324" y2="632.2120528021065"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="810.2425185574435" y="552.3397894702134"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="787.3960062920348" y2="196.44118172962413"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="736.9258628565448" y="334.45435393397224"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="568.5105558047578" y2="820.8833761590354"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="627.4831376129063" y="646.6754511486779"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="240.41753806222462" y2="355.789197773392"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="463.43662874163965" y="414.1283619558561"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="110.1286708750606" y2="487.5303595916572"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="398.29219514805766" y="479.99894286498875"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="757.3959919087707" y2="882.3278735521432"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="721.9258556649127" y="677.3976998452317"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="916.2515956700863" y2="791.3858437422098"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="801.3536575455705" y="631.926684940265"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="265.0144099919878" y2="266.1971445476508"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="475.73506470652126" y="369.3323353429855"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="892.5113321844426" y2="250.06338487373966"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="789.4835258027487" y="361.26545550603"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="964.7295499587718" y2="707.0968824839755"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="825.5926346899132" y="589.7822043111479"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="263.5700034925803" y2="754.3190956144724"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="475.0128614568175" y="613.3933108763963"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="887.7516007780888" y2="395.73744235414307"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="787.1036600995717" y="434.1024842462317"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="129.47656466164523" y2="391.9498843580292"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="407.96614204134994" y="432.20870524817474"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="940.4849488967179" y2="506.69301787060857"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="813.4703341588863" y="489.5802720044644"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="414.2001061326558" y2="878.0611784741265"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="550.3279127768552" y="675.2643523062234"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="876.5738314755106" y2="326.9304591374328"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="781.5147754482826" y="399.6989926378766"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="82.67657779131972" y2="571.011941855928"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="384.5661486061872" y="521.7397339971242"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="517.0439017397673" y2="148.03701941993168"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="601.749810580411" y="310.252272779126"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="725.8276576488211" y2="794.2302964656294"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="706.1416885349379" y="633.3489113019748"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="596.3832288265861" y2="741.6611483951856"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="641.4194741238205" y="607.064337266753"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <line x1="686.4557194210547" y1="482.4675261383203" x2="195.2398040196015" y2="599.2456504393093"
+        stroke="#322222" stroke-width="2"
+        marker-start="none" marker-end="none" />
+  <text x="440.8477617203281" y="535.8565882888148"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="12" fill="#000"></text>
+  
+  <rect x="456.45571942105465" y="455.8008594716536" width="460" height="53.33333333333333"
+        fill="white" stroke="#000" stroke-width="2" />
+  <text x="686.4557194210547" y="482.4675261383203"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">泵站配置表，管理ZMI480/ZMI375泵型及泵站运行参数</text>
+    
+  <ellipse cx="884.8293422078776" cy="450.8596917278736" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="884.8293422078776" y="450.8596917278736"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">主键ID</text>
+    
+  <ellipse cx="820.9294476356671" cy="707.0969300037505" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="820.9294476356671" y="707.0969300037505"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">项目ID</text>
+    
+  <ellipse cx="289.6099055189289" cy="195.01894037268187" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="289.6099055189289" y="195.01894037268187"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">管线ID</text>
+    
+  <ellipse cx="357.09882817443224" cy="780.3500309072944" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="357.09882817443224" y="780.3500309072944"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">泵站名称</text>
+    
+  <ellipse cx="600.6499242914601" cy="175.1078297015726" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="600.6499242914601" y="175.1078297015726"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">泵站编号</text>
+    
+  <ellipse cx="384.12098543960917" cy="145.9036927162292" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="384.12098543960917" y="145.9036927162292"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">泵站类型</text>
+    
+  <ellipse cx="903.3517325318574" cy="571.7230493953759" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="903.3517325318574" y="571.7230493953759"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">位置描述</text>
+    
+  <ellipse cx="165.87656579677605" cy="680.4969189077663" rx="70" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="165.87656579677605" y="680.4969189077663"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">ZMI480安装数量</text>
+    
+  <ellipse cx="934.0293176938324" cy="632.2120528021065" rx="70" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="934.0293176938324" y="632.2120528021065"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">ZMI480运行数量</text>
+    
+  <ellipse cx="787.3960062920348" cy="196.44118172962413" rx="85" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="787.3960062920348" y="196.44118172962413"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">ZMI480单泵扬程(m)</text>
+    
+  <ellipse cx="568.5105558047578" cy="820.8833761590354" rx="100" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="568.5105558047578" y="820.8833761590354"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">ZMI480额定流量(m3/h)</text>
+    
+  <ellipse cx="240.41753806222462" cy="355.789197773392" rx="65" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="240.41753806222462" y="355.789197773392"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">ZMI480效率(%)</text>
+    
+  <ellipse cx="110.1286708750606" cy="487.5303595916572" rx="90" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="110.1286708750606" y="487.5303595916572"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">ZMI480单泵功率(kW)</text>
+    
+  <ellipse cx="757.3959919087707" cy="882.3278735521432" rx="70" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="757.3959919087707" y="882.3278735521432"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">ZMI375安装数量</text>
+    
+  <ellipse cx="916.2515956700863" cy="791.3858437422098" rx="70" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="916.2515956700863" y="791.3858437422098"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">ZMI375运行数量</text>
+    
+  <ellipse cx="265.0144099919878" cy="266.1971445476508" rx="90" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="265.0144099919878" y="266.1971445476508"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">ZMI375单泵功率(kW)</text>
+    
+  <ellipse cx="892.5113321844426" cy="250.06338487373966" rx="100" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="892.5113321844426" y="250.06338487373966"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">ZMI375额定流量(m3/h)</text>
+    
+  <ellipse cx="964.7295499587718" cy="707.0968824839755" rx="65" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="964.7295499587718" y="707.0968824839755"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">ZMI375效率(%)</text>
+    
+  <ellipse cx="263.5700034925803" cy="754.3190956144724" rx="85" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="263.5700034925803" y="754.3190956144724"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">ZMI375单泵扬程(m)</text>
+    
+  <ellipse cx="887.7516007780888" cy="395.73744235414307" rx="75" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="887.7516007780888" y="395.73744235414307"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">泵站综合效率(%)</text>
+    
+  <ellipse cx="129.47656466164523" cy="391.9498843580292" rx="55" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="129.47656466164523" y="391.9498843580292"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">电机效率(%)</text>
+    
+  <ellipse cx="940.4849488967179" cy="506.69301787060857" rx="70" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="940.4849488967179" y="506.69301787060857"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">年运行天数(天)</text>
+    
+  <ellipse cx="414.2001061326558" cy="878.0611784741265" rx="90" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="414.2001061326558" y="878.0611784741265"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">日运行小时数(小时)</text>
+    
+  <ellipse cx="876.5738314755106" cy="326.9304591374328" rx="60" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="876.5738314755106" y="326.9304591374328"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">进站压力(MPa</text>
+    
+  <ellipse cx="82.67657779131972" cy="571.011941855928" rx="65" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="82.67657779131972" y="571.011941855928"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">出站压力(MPa)</text>
+    
+  <ellipse cx="517.0439017397673" cy="148.03701941993168" rx="65" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="517.0439017397673" y="148.03701941993168"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">吸入压力(MPa)</text>
+    
+  <ellipse cx="725.8276576488211" cy="794.2302964656294" rx="50" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="725.8276576488211" y="794.2302964656294"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">排量(m3/s)</text>
+    
+  <ellipse cx="596.3832288265861" cy="741.6611483951856" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="596.3832288265861" y="741.6611483951856"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">创建时间</text>
+    
+  <ellipse cx="195.2398040196015" cy="599.2456504393093" rx="40" ry="26.666666666666664"
+           fill="white" stroke="#000" stroke-width="2" />
+  <text x="195.2398040196015" y="599.2456504393093"
+        text-anchor="middle" dominant-baseline="middle"
+        font-size="14" fill="#000">更新时间</text>
+    </svg>
